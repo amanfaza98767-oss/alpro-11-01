@@ -17,7 +17,7 @@ func main() {
 	case 5:
 		fmt.Println("Jumat")
 	case 6:
-		fmt.Println("Sabtu (akhirpekan)")
+		fmt.Println("Sabtu (akhir pekan)")
 	case 7:
 		fmt.Println("Minggu (akhir pekan)")
 	default:
