@@ -113,7 +113,7 @@ func main() {
 }
 ```
 #### Deskripsi
-Program curah.go digunakan untuk membantu merangkum data curah hujan bulanan suatu kota. Melalui program ini, pengguna bisa melihat daftar data curah hujan awal, mengetahui nilai tertinggi dan terendah beserta urutannya, mendapatkan nilai rata-rata curah hujan, serta melihat kembali susunan data tersebut dalam urutan terbalik.
+Program ini digunakan untuk membantu merangkum data curah hujan bulanan suatu kota. Melalui program ini, pengguna bisa melihat daftar data curah hujan awal, mengetahui nilai tertinggi dan terendah beserta urutannya, mendapatkan nilai rata-rata curah hujan, serta melihat kembali susunan data tersebut dalam urutan terbalik.
 
 ## Unguided
 
@@ -223,7 +223,7 @@ func main() {
 
 
 #### Deskripsi
-Program perpustakaan.go berguna untuk membantu petugas perpustakaan merapikan dan mengevaluasi data peminjaman buku. Program ini menyaring buku yang kurang diminati berdasarkan batas minimal peminjaman, menampilkan daftar buku yang tersisa, menghitung total peminjaman keseluruhan, serta menentukan buku yang paling sering dipinjam.
+Program ini berguna untuk membantu petugas perpustakaan merapikan dan mengevaluasi data peminjaman buku. Program ini menyaring buku yang kurang diminati berdasarkan batas minimal peminjaman, menampilkan daftar buku yang tersisa, menghitung total peminjaman keseluruhan, serta menentukan buku yang paling sering dipinjam.
 
 ## Kesimpulan
 Dari praktikum Modul 11 tentang Array di Go ini, ada beberapa hal yang bisa saya simpulkan:
